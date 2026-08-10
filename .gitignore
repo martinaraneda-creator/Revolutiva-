@@ -1,0 +1,11 @@
+# Claude workspace internals
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+*.tmp
+*.lock
